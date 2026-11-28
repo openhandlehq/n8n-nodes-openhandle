@@ -2175,7 +2175,7 @@ export const operationProperties: INodeProperties[] = [
 			{
 				name: 'Search Suggestions',
 				value: 'twitter.search.suggestions.list',
-				description: 'Search suggestions from public X data',
+				description: 'Deprecated: X removed its search suggestions in November 2026',
 				action: 'Search suggestions',
 				routing: {
 					request: {
